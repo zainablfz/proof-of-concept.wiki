@@ -34,3 +34,9 @@ Wat zij niet willen zien, is dat er (grote) keuzes gemaakt worden zonder dat dez
 Het eindresultaat heeft geen gebruikersgroep. Het project zal hoogstwaarschijnlijk niet live staan en is vooral gemaakt voor de developer zelf om zijn vaardigheden verder te ontwikkelen, niet als product voor een eindgebruiker.
 
 In de hypothetische casus zou het project een soort game zijn, waarbij de eindgebruiker dus algemene internetgebruikers zijn.
+
+# Interface Inventory
+
+Aangezien het losstaat van de merlin.studios website en het eigenlijk een soort game is hebben wij niet echt een huisstijl, wel hebben wij een font en assets meegekregen die we moeten verwerken hierin. 
+
+<img width="711" alt="Scherm­afbeelding 2024-06-05 om 08 12 01" src="https://github.com/zainablfz/proof-of-concept/assets/144009548/f1e69b50-1b5c-46e8-913c-98eb694d9a28">
