@@ -37,6 +37,6 @@ In de hypothetische casus zou het project een soort game zijn, waarbij de eindge
 
 # Interface Inventory
 
-Aangezien het losstaat van de merlin.studios website en het eigenlijk een soort game is hebben wij niet echt een huisstijl, wel hebben wij een font en assets meegekregen die we moeten verwerken hierin. 
+Aangezien het losstaat van de merlin.studios website en het eigenlijk een soort game is hebben wij niet echt een huisstijl, wel hebben wij een font en assets meegekregen die we moeten verwerken hierin. We hebben wel een figma file ontvangen waar wij aan kunnen houden, deze kan je in de ontwerpfase vinden. 
 
 <img width="711" alt="Scherm­afbeelding 2024-06-05 om 08 12 01" src="https://github.com/zainablfz/proof-of-concept/assets/144009548/f1e69b50-1b5c-46e8-913c-98eb694d9a28">
