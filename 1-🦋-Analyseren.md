@@ -1,3 +1,17 @@
+## Projectboard 
+Ik werk dit project weer in een projectboard om de taken en randvoorwaarden van de opdrachtgever in een goed overzicht te houden.
+* Link: [Projectboard](https://github.com/users/zainablfz/projects/7)
+
+## Break it down 
+
+### Vraag van de opdrachtgever
+
+Maak een website voor nieuwsgierige alchemisten om verschillende ingrediënten te verkennen en ermee te experimenteren om unieke drankjes te brouwen. Gebruikers leren over verschillende ingrediënten, hun eigenschappen en hoe ze samenkomen om drankjes met verschillende effecten te creëren. Benadruk creativiteit (gamification, toegankelijkheid, animaties, ontwerp en effecten om je digitale magie te tonen.
+
+### Core functionality
+
+Een pagina waarin gebruikers verschillende ingrediënten kunnen mixen om een potion te maken. Op de andere pagina een overzicht van alle potions. 
+
 # Briefing / Debriefing | 📆 03-05-2024
 
 Op maandag 3 juni zijn een groep medestudenten en ik naar merlin.studios gegaan in Haarlem. Hierbij hebben wij een uitleg gehad over waar hun bedrijf voor staan en wat zij precies doen. Daarna hebben wij een presentatie gekregen over hoe de opdracht eruit ziet. Vervolgens hebben wij een debriefing gemaakt en opgestuurd. 
