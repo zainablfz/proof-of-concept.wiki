@@ -1,5 +1,5 @@
 ## Projectboard 
-Ik werk dit project weer in een projectboard om de taken en randvoorwaarden van de opdrachtgever in een goed overzicht te houden.
+Ik werk dit project weer in een projectboard om de taken en randvoorwaarden van de opdrachtgever in een goed overzicht te houden. Zo kan ik ook goed de voortgang van het project bekijken. 
 * Link: [Projectboard](https://github.com/users/zainablfz/projects/7)
 
 ## Break it down 
