@@ -1,6 +1,6 @@
 ## User Test
 
-Taken
+**Taken**
 
 * Een potion brewen
 
