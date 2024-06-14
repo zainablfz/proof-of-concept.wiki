@@ -1,9 +1,17 @@
-## User Test
+# User Test
 
-**Taken**
+### Taken
 
 * Een potion brewen
 
 **Scenario**
 
 Je vindt het leuk om in je vrije tijd games te spelen en komt op de Merlin Book's of Potions webgame. Brew een potion. 
+
+## Testresultaten
+
+### Tester 1: 
+* Het beginscherm geeft duidelijk aan wat ik kan doen (zero state)
+* Initiële gedachte was om de ingredienten te slepen naar de cauldron (drag & drop)
+* Wanneer ik op de ingrediënten klik is het niet duidelijk dat het aan het brewen is
+* Suggestie: misschien kan je instructies erbij zetten hoe ik een potion kan maken
