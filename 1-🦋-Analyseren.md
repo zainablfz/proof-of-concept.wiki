@@ -49,7 +49,19 @@ Het eindresultaat heeft geen gebruikersgroep. Het project zal hoogstwaarschijnli
 
 In de hypothetische casus zou het project een soort game zijn, waarbij de eindgebruiker dus algemene internetgebruikers zijn.
 
-# Interface Inventory
+# Reactie/ Feedback van opdrachtgever | 📆 05-06-2024
+
+Hoi team, Hierbij nog wat feedback op de debriefing van gister.
+
+* Servin Nissen mag worden vervangen met Emiel Muis (emiel@merlin.studio)
+* Oplevering 19/06/2024
+
+De randvoorwaarden zijn op het moment genoteerd als een omschrijving maar het zou fijn zijn als jullie deze puntsgewijs kunnen noteren zodat er meer overzicht is over wat de voorwaarden zijn. 
+
+Antwoord op vraag: de assets die momenteen in de API staan kunnen we helaas niet aanleveren in SVG omdat deze zijn gegenereerd door AI.
+Laat maar weten of jullie nog andere vragen hebben!
+
+# Interface Inventory 
 
 Aangezien het losstaat van de merlin.studios website en het eigenlijk een soort game is hebben wij niet echt een huisstijl, wel hebben wij een font en assets meegekregen die we moeten verwerken hierin. We hebben wel een figma file ontvangen waar wij aan kunnen houden, deze kan je in de ontwerpfase vinden. 
 
