@@ -357,3 +357,13 @@ Ik heb vaste waardes aan de images gegeven om CLS te voorkomen:
 ``` HTML
 <img src="<%= ingredient.asset %>" alt="<%= ingredient.name %>" width="80" height="80">
 ```
+## Responsive image formats
+Ik bied met behulp van het `<picture>` element met daarin verschillende `<source>` verschillende image formats. 
+
+``` HTML
+  <picture>
+    <source src="../../assets/images/cauldron.avif" type="image/avif">
+    <source src="../../assets/images/cauldron.webp" type="image/webp">
+    <img src="../../assets/images/cauldron.png" class="cauldron" id="cauldron" alt="cauldron" width="400" height="400">
+  </picture>
+```
