@@ -1,4 +1,4 @@
-# User Test
+# User Test | 📆 14-06-2024
 
 ### Taken
 
@@ -32,4 +32,35 @@ Globale feedbackpunten:
 * Suggestie: misschien kan je instructies erbij zetten hoe ik een potion kan maken. 
 
 Zij ging best snel door de game heen, waarbij zij ook eerst dacht dat er een drag-and-drop functionaliteit aanwezig was. Hierna kwam zij vrij snel achter dat dit ook gedaan kan worden door erop te klikken. Tijdens het toevoegen van de ingrediënten gaf zij aan dat ze niet zeker wist dat de potion nu aan het brewen is. Hierbij vroeg ik: **"Waarom denk je dat je momenteel geen potion aan het maken bent?"** Waarop zij antwoordde dat zij desondanks de feedback dat ze op de ingrediënten heeft geklikt, niet genoeg feedback krijgt of de potion nu aan het brewen is. Hierbij vroeg ik door: **"Wat zou het duidelijker maken dat je dit wel aan het doen bent?"** Hierop antwoordde zij dat ze graag iets had gezien in de cauldron qua feedback, zodat zij weet dat ze de ingrediënten daar aan het brewen is. 
+
+# Tussentijdse meeting Merlin | 📆 14-06-2024
+
+Op vrijdag 14 juni hebben mijn groepje en ik een tussentijdse meeting met Merlin.studios om te kijken wat de voortgang is en of er eventueel vragen zijn. Hier hebben wij ons werk kort gepresenteerd en hebben wij feedback gekregen op wat wij hebben gemaakt. 
+
+**Algemene feedback**
+
+* Tab-Indexes wil je liever vermijden en is eigenlijk niet bedoeld voor elementen die niet klikbaar zijn.
+* Tip: als je overflow:auto; gebruikt, heb je geen scroll balkjes
+* Nog een paar dagen! Zorg dat de belangrijkste elementen erin zitten (het brouwen en het resultaat) en daag jezelf uit om nog iets uitdagends of persoonlijks toe te voegen om het eigen te maken, succes!
+
+**Persoonlijke feedback**
+
+* De intro-animatie voorspelt een levendige experience, probeer dit door te zetten in de rest van de site.
+* Kijk nog even naar de layout van de site, misschien kan je dingen verplaatsen en spacings aanpassen om er een werkend geheel van te maken. 
+* Goed dat je een error state hebt toegevoegd (You need 2 or more ingredients to brew a potion), misschien kan je deze error beter stylen zodat hij beter bij de pagina past, of er misschien een state van maken binnen de experience (bijvoorbeeld Toast UI Element)
+
+
+# Sprint review | 📆 19-06-2024
+
+Vandaag zijn ik en mijn groepje naar Merlin.studios geweest voor de sprint review. Hier hebben wij ons werk gepresenteerd en hebben wij feedback gekregen op wat we hebben gemaakt.
+
+**Persoonlijke feedback**
+
+* Leuk dat je wat animaties hebt toegevoegd aan de card
+* Nice Toast Animation
+* Goed dat je jezelf hebt uitgedaagd om dragging toe te voegen aan de cauldron
+* Heeft zichzelf uitgedaagd in animaties
+
+* Design is veilig
+* Mist lijst met ingrediënten en recipe book
 
