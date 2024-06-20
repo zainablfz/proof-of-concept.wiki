@@ -78,7 +78,7 @@ app.get('/nasty-potion', (request, response) =>{
   response.render('nasty-potion')
 })
 ``` 
-## POST Route maken
+## Brew a Potion | POST Route
 
 ``` JavaScript
 // POST-route
@@ -123,8 +123,6 @@ app.post('/brew', (request, response) => {
 
 
 # Basic HTML & CSS
-
-# Brew a potion | POST-route
 
 # Progressive Enhancement 
 
