@@ -1,11 +1,31 @@
-
-
-
-
-
 # HTML Validator
 
+## Index pagina
+
+<img width="1433" alt="Scherm­afbeelding 2024-06-20 om 21 32 09" src="https://github.com/zainablfz/proof-of-concept/assets/144009548/0d7caf35-d66e-47ff-bbe2-5f75810a6605">
+
+## Brew pagina
+
+Voor de brew pagina krijg ik deze errors te zien. Dit komt omdat ik voor de `value` en `id` `<%= ingredient.id %>` heb gebruikt.
+<img width="1349" alt="Scherm­afbeelding 2024-06-20 om 21 34 59" src="https://github.com/zainablfz/proof-of-concept/assets/144009548/ee3570e8-5f30-4244-9a21-b193c4ee0cdf">
+
 # Lighthouse
+
+Ik heb een Lighthouse test gedaan voor performance en accessibility voor de index- en de brew pagina. 
+
+## Index pagina
+
+Voor deze pagina zijn de scores voor accessibility **100** en voor performance **94**
+<img width="820" alt="Scherm­afbeelding 2024-06-20 om 20 57 48" src="https://github.com/zainablfz/proof-of-concept/assets/144009548/f44d0f7c-ce5d-495c-9736-b12b96b75a76">
+
+<img width="987" alt="Scherm­afbeelding 2024-06-20 om 20 57 23" src="https://github.com/zainablfz/proof-of-concept/assets/144009548/c659ca02-0750-45de-9538-8e40c8a20a88">
+
+
+
+## Brew pagina
+Voor deze pagina zijn de scores voor accessibility **100** en voor performance **93**
+<img width="888" alt="Scherm­afbeelding 2024-06-20 om 20 58 31" src="https://github.com/zainablfz/proof-of-concept/assets/144009548/96373072-c898-4626-9fbf-bbd4faa16475">
+<img width="990" alt="Scherm­afbeelding 2024-06-20 om 20 58 41" src="https://github.com/zainablfz/proof-of-concept/assets/144009548/5e4dcc45-c159-4163-aea1-df89bd3e551e">
 
 
 # User Test | 📆 14-06-2024
