@@ -345,3 +345,15 @@ En wanneer een fieldset element een kind heeft dat "focus visible" is (fieldset:
 
 
 # Performance
+
+## Cumulative Layout Shifts
+
+Ik heb vaste waardes aan de images gegeven om CLS te voorkomen: 
+
+``` HTML
+<img src="../../assets/images/cauldron.png" class="cauldron" id="cauldron" alt="cauldron" width="400" height="400">
+```
+
+``` HTML
+<img src="<%= ingredient.asset %>" alt="<%= ingredient.name %>" width="80" height="80">
+```
