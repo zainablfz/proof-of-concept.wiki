@@ -325,5 +325,23 @@ In JavaScript ziet de drag-and-drop event er zo uit:
 ```
 
 # Accessibility
+Een van de randvoorwaarden van dit project is dat de interactieve elementen keyboard accessible moeten zijn. 
+
+Dit heb ik zo in CSS gedaan:
+
+``` CSS 
+:focus:not(:focus-visible) ~ .ingredient-card {
+  visibility: hidden;
+  opacity: 0;
+}
+
+fieldset:has(:focus-visible) ~ .ingredient-card {
+  visibility: visible;
+  opacity: 1;
+```
+
+Dit zorgt ervoor dat wanneer een element de focus heeft maar de focus niet zichtbaar is (:focus:not(:focus-visible)), worden bijbehorende .ingredient-card elementen verborgen en doorzichtig gemaakt.
+En wanneer een fieldset element een kind heeft dat "focus visible" is (fieldset:has(:focus-visible)), worden bijbehorende .ingredient-card elementen zichtbaar en ondoorzichtig gemaakt.
+
 
 # Performance
