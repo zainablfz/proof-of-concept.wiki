@@ -1,6 +1,6 @@
 
 ## Sitemap/ UML diagram
-Ik heb een UML diagram geschetst om een overzicht te krijgen over hoe de paginatie eruitziet van de pagina om mijn project zo snel en goed mogelijk op te zetten in het server.js bestand.
+Ik heb een UML diagram geschetst om een overzicht te krijgen over hoe de paginatie eruitziet van de website om mijn project zo snel en goed mogelijk op te zetten in het server.js bestand.
 
 <img width="447" alt="Scherm­afbeelding 2024-06-06 om 21 50 25" src="https://github.com/zainablfz/proof-of-concept/assets/144009548/3a4befea-63aa-4d0b-8527-ea63e5c0480d">
 
