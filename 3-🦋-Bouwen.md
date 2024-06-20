@@ -191,10 +191,140 @@ Ik heb ook met `@supports` de scrollbar hidden gemaakt, indien de browser dit su
 ```
 
 ## Laag 3 (usable) | Toast Animation
+Na feedback van de tussentijdse meeting heb ik een toast animation gemaakt om de gebruiker feedback te geven dat zij 2 of meer ingrediënten moeten toevoegen om een potion te maken indien zij maar 0/1 hebben aangeklikt. 
 
+In de HTML is het alleen een `p` element met een id en een class
 
+``` HTML
+<p id="toast" class="toast">You need 2 or more ingredients to brew a potion.</p>
+```
 
-## Drag-and-drop
+In de CSS heb ik er een styling aan gegeven en een animatie voor wanneer het in beeld verschijnt:
+
+``` CSS
+.toast.show {
+  visibility: visible;
+  animation: fadein 0.5s, fadeout 0.5s 2.5s;
+}
+
+@keyframes fadein {
+  from {
+    bottom: 0;
+    opacity: 0;
+  }
+  to {
+    bottom: 30px;
+    opacity: 1;
+  }
+}
+@keyframes fadeout {
+  from {
+    bottom: 30px;
+    opacity: 1;
+  }
+  to {
+    bottom: 0;
+    opacity: 0;
+  }
+}
+```
+
+In de JS ziet het er zo uit, deze code definieert een JavaScript-functie die een tijdelijke berichtvenster toont op een webpagina met een opgegeven tekst. Het bericht blijft 3 seconden zichtbaar en verdwijnt daarna automatisch:
+
+``` JavaScript
+  function showToast(message) {
+    toast.textContent = message;
+    toast.className = 'toast show';
+    setTimeout(() => {
+      toast.className = 'toast';
+    }, 3000);
+  }
+  form.addEventListener('submit', function(event) {
+    event.preventDefault(); 
+
+    const formData = new FormData(form);
+
+    const selectedIngredients = Array.from(formData.getAll('ingredients'));
+
+    if (selectedIngredients.length < 2) {
+      showToast('You need 2 or more ingredients to brew a potion.');
+      return;
+    }
+
+    fetch('/brew', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify(Object.fromEntries(formData))
+    })
+    .then(response => {
+      if (!response.ok) {
+        return response.text().then(text => { throw new Error(text); });
+      }
+      return response.json();
+    })
+    .then(data => {
+      console.log('Success:', data);
+    })
+    .catch(error => {
+      console.error('Error:', error);
+      if (error.message === 'No matching potion found.') {
+        // window.location.href = '/nasty-potion'; 
+      } else {
+        {
+        window.location.href = '/nasty-potion'; // Redirect naar nasty potion pagina
+      };
+      }
+    });
+  });
+});
+```
+
+## Laag 4 (pleasurable laag) | Drag-and-drop
+
+Als de laatste laag heb ik mij gefocust op het maken van een drag-and-drop functionaliteit. Dit kwam uit de user testen waarbij beide gebruikers de eerste gedachte was om de ingrediënten in de cauldron te slepen. 
+
+In de HTML heb ik de `.ingredients-container` een `draggable=true` gegeven:
+
+```HTML
+<div class="ingredients-container" draggable="true"
+
+```
+
+In JavaScript ziet de drag-and-drop event er zo uit:
+
+``` JavaScript
+ ingredientsContainers.forEach(container => {
+    container.addEventListener('dragstart', function(event) {
+      event.dataTransfer.setData('text/plain', container.id);
+    });
+  });
+
+  cauldron.addEventListener('drop', function(event) {
+    event.preventDefault();
+
+    const ingredientId = event.dataTransfer.getData('text/plain');
+    const ingredientContainer = document.getElementById(ingredientId);
+    const ingredientValue = ingredientId.replace('ingredient-', '');
+
+    console.log('Ingrediënt ID:', ingredientId);
+
+    cauldron.appendChild(ingredientContainer);
+
+    let input = document.createElement('input');
+    input.type = 'hidden';
+    input.name = 'ingredients';
+    input.value = ingredientValue;
+    form.appendChild(input);
+
+    console.log('Formulierdata:', new FormData(form));
+  });
+
+  cauldron.addEventListener('dragover', function(event) {
+    event.preventDefault();
+  });
+```
 
 # Accessibility
 
