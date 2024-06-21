@@ -8,6 +8,8 @@ Welcome to the proof-of-concept wiki!
 * [5 🦋 Testen](https://github.com/zainablfz/proof-of-concept/wiki/5-%F0%9F%A6%8B-Testen)
 
 
+<img width="518" alt="Scherm­afbeelding 2024-06-21 om 02 16 07" src="https://github.com/zainablfz/proof-of-concept/assets/144009548/e65638ef-36b1-4930-9fbf-e8eea8e42712">
+
 ***
 
 ## DOD
