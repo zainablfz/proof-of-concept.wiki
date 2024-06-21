@@ -32,6 +32,7 @@ const apiUrl = "https://potion-api-jet.vercel.app/",
 ```
 
 ## GET Routes aanmaken
+Ik heb meerdere GET-routes gemaakt voor de website. 
 
 ``` JavaScript
 app.get('/', (request, response) => {
@@ -79,6 +80,8 @@ app.get('/nasty-potion', (request, response) =>{
 })
 ``` 
 ## Brew a Potion | POST Route
+
+Ik heb ook een POST-route aangemaakt voor het brewen van een potion, waar het checkt of de ingrediënten een match zijn met de potions
 
 ``` JavaScript
 // POST-route
