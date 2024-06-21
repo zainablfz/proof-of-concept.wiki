@@ -125,6 +125,7 @@ app.post('/brew', (request, response) => {
 # Basic CSS
 
 Ik heb voordat ik begon met de styling de `custom properties` ingesteld voor het project. Dit zijn de kleuren en de font-face. 
+``` CSS
 
 @font-face {
   font-family: "MedievalSharp";
@@ -138,6 +139,7 @@ Ik heb voordat ik begon met de styling de `custom properties` ingesteld voor het
   --white: #fff;
   --black: #000;
 }
+```
 
 # Progressive Enhancement 
 
