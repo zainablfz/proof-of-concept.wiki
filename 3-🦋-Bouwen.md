@@ -195,6 +195,7 @@ input:checked ~ label img:nth-child(1) {
  filter: blur(3px) grayscale(80%);
 }
 ```
+<img width="554" alt="Scherm­afbeelding 2024-06-21 om 09 52 18" src="https://github.com/zainablfz/proof-of-concept/assets/144009548/1ae8d182-e741-4db4-925c-32629f58c453">
 
 Ik heb ook met `@supports` de scrollbar hidden gemaakt, indien de browser dit support. 
 ``` CSS
@@ -206,7 +207,8 @@ Ik heb ook met `@supports` de scrollbar hidden gemaakt, indien de browser dit su
 ```
 
 ## Laag 3 (usable) | Toast Animation
-Na feedback van de tussentijdse meeting heb ik een toast animation gemaakt om de gebruiker feedback te geven dat zij 2 of meer ingrediënten moeten toevoegen om een potion te maken indien zij maar 0/1 hebben aangeklikt. 
+Na feedback van de tussentijdse meeting heb ik een toast animation gemaakt om de gebruiker feedback te geven dat zij 2 of meer ingrediënten moeten toevoegen om een potion te maken indien zij maar 0/1 hebben aangeklikt. Zo ziet het eruit:
+<img width="557" alt="Scherm­afbeelding 2024-06-21 om 09 53 01" src="https://github.com/zainablfz/proof-of-concept/assets/144009548/0b642977-397d-4310-8a5f-e52ceae4fd06">
 
 In de HTML is het alleen een `p` element met een id en een class
 
