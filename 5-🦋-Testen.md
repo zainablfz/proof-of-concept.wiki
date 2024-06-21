@@ -27,6 +27,10 @@ Voor deze pagina zijn de scores voor accessibility **100** en voor performance *
 <img width="888" alt="Scherm­afbeelding 2024-06-20 om 20 58 31" src="https://github.com/zainablfz/proof-of-concept/assets/144009548/96373072-c898-4626-9fbf-bbd4faa16475">
 <img width="990" alt="Scherm­afbeelding 2024-06-20 om 20 58 41" src="https://github.com/zainablfz/proof-of-concept/assets/144009548/5e4dcc45-c159-4163-aea1-df89bd3e551e">
 
+# Accessibility
+Ik heb getest of alle interactieve elementen keyboard accessible zijn, aangezien dit een must have is voor de opdrachtgever. De interactieve elementen krijgen een blauwe omlijning zodat de gebruiker weet dat hij/zij op dat interactieve element is.
+<img width="196" alt="Scherm­afbeelding 2024-06-21 om 11 33 12" src="https://github.com/zainablfz/proof-of-concept/assets/144009548/38a0e1e8-3fc0-4127-bb88-407c9dc8fd0d">
+
 
 # User Test | 📆 14-06-2024
 
