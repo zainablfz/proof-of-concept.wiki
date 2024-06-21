@@ -303,7 +303,7 @@ In de JS ziet het er zo uit, deze code definieert een JavaScript-functie die een
 
 ## Laag 4 (pleasurable laag) | Drag-and-drop
 
-Als de laatste laag heb ik mij gefocust op het maken van een drag-and-drop functionaliteit. Dit kwam uit de user testen waarbij beide gebruikers de eerste gedachte was om de ingrediënten in de cauldron te slepen. 
+Na feedback te hebben verzameld na de user tests heb ik geconcludeerd dat de gebruikers de ingrediënten wilden slepen naar de cauldron. Als de laatste laag heb ik mij daarom gefocust op het maken van een drag-and-drop functionaliteit. Dit kwam uit de user testen waarbij beide gebruikers de eerste gedachte was om de ingrediënten in de cauldron te slepen. 
 
 In de HTML heb ik de `.ingredients-container` een `draggable=true` gegeven:
 
